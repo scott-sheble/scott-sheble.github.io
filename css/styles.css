@@ -589,6 +589,10 @@ form textarea {
   text-align: start;
 }
 
+.portfolio-header + .portfolio-home > .content-box > h2 {
+  text-align: center;
+}
+
 @media (max-width: 768px) {
   .header-links {
     column-gap: 0.5rem;
