@@ -495,14 +495,22 @@ header {
   gap: 24px;
 }
 
-.linkedin-card {
-  display: block;
+.contact-cards {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
   width: 100%;
   max-width: 285px;
   min-width: 0;
 }
 
-.linkedin-card img {
+.contact-cards a {
+  display: block;
+  max-width: 100%;
+}
+
+.contact-cards img {
   display: block;
   width: 100%;
   max-width: 100%;
