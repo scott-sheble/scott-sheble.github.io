@@ -485,15 +485,27 @@ header {
   margin-bottom: 10px;
 }
 
-#contact {
-  --contact-glow: 0 0 18px rgb(0 145 255 / 40%);
-  background-color: rgb(0 0 0 / 55%);
-  border: 1px solid var(--link);
-  box-shadow: var(--contact-glow);
+.portfolio-panels {
+  --panel-border: #245587;
+  --panel-glow: 0 0 18px rgb(0 145 255 / 40%);
 }
 
-#contact:focus-within {
-  box-shadow: 0 0 0 3px var(--focus-boxshadow), var(--contact-glow);
+.portfolio-panels > .content-box,
+.portfolio-panels .project-grid article {
+  background-color: rgb(0 0 0 / 55%);
+  border: 1px solid var(--panel-border);
+}
+
+.portfolio-panels > .content-box:hover,
+.portfolio-panels .project-grid article:hover {
+  border-color: var(--link);
+  box-shadow: var(--panel-glow);
+}
+
+.portfolio-panels > .content-box:focus-within,
+.portfolio-panels .project-grid article:focus-within {
+  border-color: var(--link);
+  box-shadow: 0 0 0 3px var(--focus-boxshadow), var(--panel-glow);
 }
 
 .contact-list { list-style: none; padding: 0; margin: 0; }
@@ -522,11 +534,17 @@ header {
 }
 
 .contact-cards img {
+  outline: 1px solid var(--panel-border);
   display: block;
   width: 100%;
   max-width: 100%;
   height: auto;
   border-radius: 8px;
+}
+
+.contact-cards a:is(:hover, :focus-visible) img {
+  outline: 1px solid var(--link);
+  box-shadow: var(--panel-glow);
 }
 
 @media (max-width: 600px) {
@@ -610,6 +628,22 @@ form textarea {
 
 .header-links a {
   text-underline-offset: 0.2em;
+}
+
+.header-links .header-page-link a {
+  color: #ffa54c;
+}
+
+.header-links .header-page-link a:is(:hover, :focus-visible) {
+  color: #ffc485;
+}
+
+.header-links .header-page-link.home-projects-link a {
+  color: #6ee88c;
+}
+
+.header-links .header-page-link.home-projects-link a:is(:hover, :focus-visible) {
+  color: #a0f5b2;
 }
 
 .header-label-short {
