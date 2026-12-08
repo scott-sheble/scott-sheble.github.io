@@ -485,12 +485,23 @@ header {
   margin-bottom: 10px;
 }
 
-.contact-list { list-style: none; padding: 0; margin-bottom: 24px; }
+#contact {
+  --contact-glow: 0 0 18px rgb(0 145 255 / 40%);
+  background-color: rgb(0 0 0 / 55%);
+  border: 1px solid var(--link);
+  box-shadow: var(--contact-glow);
+}
+
+#contact:focus-within {
+  box-shadow: 0 0 0 3px var(--focus-boxshadow), var(--contact-glow);
+}
+
+.contact-list { list-style: none; padding: 0; margin: 0; }
 .contact-list li { margin-bottom: 10px; font-size: 0.95em; }
 
 .contact-layout {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
   justify-content: space-between;
   gap: 24px;
 }
