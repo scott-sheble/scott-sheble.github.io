@@ -40,5 +40,105 @@
         "scrollbar.shadow": "#00000000"
     },
     "peacock.color": "#dd0531",
-    "liveServer.settings.port": 5501
+    "liveServer.settings.port": 5501,
+    "editor.tokenColorCustomizations": {
+        "comments": "#B8B8B8",
+        "keywords": "#F5A0C0",
+        "strings": "#A8CC8C",
+        "numbers": "#E9A178",
+        "functions": "#BE9CFF",
+        "variables": "#BE9CFF",
+        "types": "#BE9CFF",
+        "textMateRules": [
+            {
+                "scope": [
+                    "source",
+                    "text"
+                ],
+                "settings": {
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "comment",
+                    "comment.line",
+                    "comment.block",
+                    "punctuation.definition.comment"
+                ],
+                "settings": {
+                    "foreground": "#B8B8B8",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "keyword",
+                    "keyword.control",
+                    "keyword.operator",
+                    "keyword.operator.assignment",
+                    "keyword.operator.arithmetic",
+                    "keyword.operator.comparison",
+                    "keyword.operator.logical",
+                    "keyword.operator.wordlike",
+                    "storage.type",
+                    "storage.modifier"
+                ],
+                "settings": {
+                    "foreground": "#F5A0C0",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "variable",
+                    "variable.other",
+                    "variable.parameter",
+                    "variable.language",
+                    "entity.name.function",
+                    "entity.name.type",
+                    "entity.name.class",
+                    "support.function",
+                    "support.type",
+                    "support.class",
+                    "constant.language"
+                ],
+                "settings": {
+                    "foreground": "#BE9CFF",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": "constant.numeric",
+                "settings": {
+                    "foreground": "#E9A178",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "string",
+                    "string.quoted",
+                    "punctuation.definition.string"
+                ],
+                "settings": {
+                    "foreground": "#A8CC8C",
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": [
+                    "keyword.operator.assignment.python",
+                    "keyword.operator.arithmetic.python",
+                    "keyword.operator.comparison.python",
+                    "keyword.operator.logical.python",
+                    "keyword.operator.wordlike.python"
+                ],
+                "settings": {
+                    "foreground": "#F5A0C0",
+                    "fontStyle": "italic"
+                }
+            }
+        ]
+    }
 }
