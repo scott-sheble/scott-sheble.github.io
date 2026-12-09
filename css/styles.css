@@ -832,13 +832,22 @@ main > .content-box {
   margin-top: 0.35rem;
 }
 
-/* Header link transitions */
-.portfolio-header .header-links a {
-    transition: color 0.2s ease;
+/* All header links turn orange on hover */
+
+.portfolio-header .header-links a:hover,
+
+.portfolio-header .header-links .header-page-link a:hover {
+
+    color: #FFB380 !important;
+
 }
 
-/* Header link hover effect */
-.portfolio-header .header-links a:hover {
-    color: #ff802c;
+/* Smooth color transition */
+
+.portfolio-header .header-links a {
+
+    transition: color 0.2s ease;
+
 }
+
 
