@@ -831,3 +831,13 @@ main > .content-box {
 .leaderboard .score-actions {
   margin-top: 0.35rem;
 }
+
+/* Header link transitions */
+.portfolio-header .header-links a {
+    transition: color 0.2s ease;
+}
+
+/* Header link hover effect */
+.portfolio-header .header-links a:hover {
+    color: #FFB380;
+}
