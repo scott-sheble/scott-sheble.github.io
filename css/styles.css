@@ -839,9 +839,6 @@ main > .content-box {
 
 /* Header link hover effect */
 .portfolio-header .header-links a:hover {
-    color: #ed711e;
+    color: #ff802c;
 }
 
-.portfolio-header h1 a:hover {
-    color: #ed711e;
-}
