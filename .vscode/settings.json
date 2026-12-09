@@ -42,6 +42,102 @@
     "peacock.color": "#dd0531",
     "liveServer.settings.port": 5501,
     "editor.tokenColorCustomizations": {
+        "[GitHub Blue]": {
+            "textMateRules": [
+                {
+                    "scope": [
+                        "source",
+                        "text"
+                    ],
+                    "settings": {
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": [
+                        "comment",
+                        "comment.line",
+                        "comment.block",
+                        "comment.line.number-sign.python",
+                        "punctuation.definition.comment"
+                    ],
+                    "settings": {
+                        "foreground": "#ffffffd8",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": [
+                        "keyword",
+                        "keyword.control",
+                        "keyword.control.flow",
+                        "keyword.control.flow.python",
+                        "keyword.control.import",
+                        "keyword.control.import.python",
+                        "keyword.operator",
+                        "storage",
+                        "storage.type",
+                        "storage.modifier",
+                        "storage.type.function.python",
+                        "storage.type.class.python"
+                    ],
+                    "settings": {
+                        "foreground": "#F5A0C0",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": [
+                        "variable",
+                        "variable.other",
+                        "variable.parameter",
+                        "variable.language",
+                        "entity.name.function",
+                        "entity.name.type",
+                        "entity.name.class",
+                        "support.function",
+                        "support.type",
+                        "support.class",
+                        "constant.language"
+                    ],
+                    "settings": {
+                        "foreground": "#BE9CFF",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": "constant.numeric",
+                    "settings": {
+                        "foreground": "#E9A178",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": [
+                        "string",
+                        "string.quoted",
+                        "punctuation.definition.string"
+                    ],
+                    "settings": {
+                        "foreground": "#A8CC8C",
+                        "fontStyle": "italic"
+                    }
+                },
+                {
+                    "scope": [
+                        "entity.name.tag",
+                        "entity.other.attribute-name",
+                        "support.type.property-name",
+                        "support.constant.property-value",
+                        "meta.tag",
+                        "markup"
+                    ],
+                    "settings": {
+                        "fontStyle": "italic"
+                    }
+                }
+            ]
+        },
         "comments": "#B8B8B8",
         "keywords": "#F5A0C0",
         "strings": "#A8CC8C",
