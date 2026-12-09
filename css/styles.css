@@ -841,3 +841,7 @@ main > .content-box {
 .portfolio-header .header-links a:hover {
     color: #FFB380;
 }
+
+.portfolio-header h1 a:hover {
+    color: #FFB380;
+}
